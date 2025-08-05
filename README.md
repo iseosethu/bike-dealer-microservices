@@ -42,12 +42,6 @@ bike-dealer-app/
 ├── docker-compose.yml
 └── README.md
 
-markdown
-Copy
-Edit
-
----
-
 ## 🚀 How to Run the App Locally
 
 ### 🧩 Prerequisites
@@ -61,16 +55,12 @@ Edit
 
 1. Clone this repo:
 
-```bash
 git clone https://github.com/YOUR_USERNAME/bike-dealer-microservices.git
 cd bike-dealer-microservices
 Create .env files inside each service (product-service, order-service) with DB and port settings.
 
 Start everything with Docker:
 
-bash
-Copy
-Edit
 docker-compose up --build
 Open Postman and test the following:
 
@@ -78,8 +68,7 @@ Open Postman and test the following:
 POST /products
 
 json
-Copy
-Edit
+
 {
   "name": "Brake Pads",
   "description": "For Bajaj Pulsar",
@@ -93,8 +82,7 @@ GET /products/:id
 POST /orders
 
 json
-Copy
-Edit
+
 {
   "product_id": 1,
   "quantity": 2,
@@ -126,16 +114,13 @@ order-service	4002	Order creation and stock update
 🔐 Environment Variables
 Example .env for product-service:
 
-env
-Copy
-Edit
+
 DATABASE_URL=postgresql://postgres:postgres@postgres_product:5432/product_db?search_path=public
 PORT=4001
 Example .env for order-service:
 
 env
-Copy
-Edit
+
 PORT=4002
 PG_HOST=postgres_product
 PG_PORT=5432
